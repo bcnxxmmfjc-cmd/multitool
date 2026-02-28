@@ -1,0 +1,5 @@
+python -m venv 
+source pyenv/bin/activate
+pip install -r requierments.txt 
+python3 install.py
+pyhton3 Z17MultiTool
